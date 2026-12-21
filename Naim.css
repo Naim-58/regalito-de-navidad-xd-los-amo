@@ -1,0 +1,68 @@
+html{
+    background-image: url(https://images.justwatch.com/backdrop/208458707/s640/higurashi-no-naku-koro-ni.jpg);
+    background-size: cover;       
+    background-position: center;     
+    background-repeat: no-repeat;    
+    background-attachment: fixed;    
+    background-color: rgb(192, 161, 221);
+
+}
+h1{
+ 
+    margin-left: 200px;
+    margin-right: 200px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+}
+h2{
+    text-align: center;
+    background-color: aliceblue;
+}
+.container{
+    border-color: rgb(42, 80, 80);
+    border-radius: 20px;
+    margin-left: 120px;
+    margin-right: 120px;
+    background-color: #faa0a0cb;
+}
+#Hola1{ 
+    border-radius: 4px;
+    margin-left: 400px;
+    margin-right: 400px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    color: rgb(17, 17, 119);
+}
+#Hola2{
+   border-radius: 6px;
+    margin-left: 400px;
+    margin-right: 400px;
+    background-color: rgb(233, 232, 232);
+    text-align: center;
+    color: rgb(85, 14, 14);
+}
+#Hola3{
+    border-radius: 8px;
+    margin-left: 400px;
+    margin-right: 400px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    color: rgb(13, 94, 44);
+}
+#Hola4{
+     border: 2px solid black;
+    border-radius: 9px;
+    margin-left: 100px;
+    margin-right: 100px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    color: rgb(95, 25, 95);
+}
+#brou{
+
+    color: rgb(0, 0, 0);
+}
+#azucar{
+    background-color: rgb(136, 54, 17);
+ color: aqua;
+}
