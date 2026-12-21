@@ -1,0 +1,46 @@
+html{
+    background-image: url(https://wallpaper.forfun.com/fetch/7e/7e7985adb08b7aa711799af232379f14.jpeg);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+    background-attachment: fixed; 
+    background-color: #a00bad;
+}
+.soul{
+     border: 2px solid black;
+   color: rgb(198, 113, 255);
+     margin-left: 100xp;
+    margin-right: 100xp;
+}
+#Maka{
+    
+    background-color: rgba(71, 12, 88, 0.685);
+    color: rgb(186, 120, 248);
+    text-align: center;
+}
+#Ayuda
+{
+     border: 2px solid black;
+text-align: center;
+color: #8042d1;
+margin-left: 100px;
+margin-right: 100px;
+    border-radius: 9px;
+}
+.buenas
+{
+border-radius: 6px;
+background-color: rgba(44, 36, 94, 0.733);
+margin-left: 400px;
+margin-right: 400px;
+}
+ button
+ {
+    color: rgb(122, 129, 20);
+    border-radius: 8px;
+border-color: rgb(69, 0, 231);
+    background-color: black;
+ }
+ #brou{
+    color: rgb(133, 60, 50);
+ }

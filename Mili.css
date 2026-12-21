@@ -1,0 +1,49 @@
+
+html{
+background-image: url(https://images4.alphacoders.com/974/thumb-1920-974584.png);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+    background-attachment: fixed; 
+    background-color: rgb(209, 80, 112);
+}
+
+h1{
+    background-color: rgba(228, 110, 110, 0.753);
+ border: 2px solid black;
+ text-align: center;
+ margin-left: 200px;
+ margin-right: 200px;
+}
+#Ayuda
+{
+    background-color: rgba(228, 125, 139, 0.74);
+    text-align: center;
+    color: rgb(0, 0, 0);
+border-radius: 9px;
+}
+.buenas
+{
+border-radius: 6px;
+margin-left: 300px;
+margin-right: 300px;
+}
+#cinto
+{
+    margin-left: 200px;
+}
+#circulo
+{
+margin-left: 575px;
+ }
+
+ button
+ {
+    color: rgb(6, 240, 181);
+    border-radius: 8px;
+border-color: rgb(238, 174, 100);
+    background-color: black;
+ }
+ #brou{
+    color: rgb(174, 223, 126);
+ }
