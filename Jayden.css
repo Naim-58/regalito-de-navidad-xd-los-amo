@@ -1,0 +1,24 @@
+html{
+    background-image: url(https://preview.redd.it/is-there-an-attack-on-titan-image-gallery-v0-cijtjvjdofv91.jpg?width=1920&format=pjpg&auto=webp&s=eaaa3caa052879784bab808595ccaeacb6b43060);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+    background-attachment: fixed; 
+    background-color: rgb(19, 36, 112);
+}
+h1{
+    background-color: rgba(22, 22, 131, 0.596);
+     border: 2px solid black;
+    color: rgb(229, 255, 0);
+    text-align: center;
+
+}
+#Ayuda
+{
+background-color: rgb(15, 15, 105);
+text-align: center;
+color: rgb(228, 243, 15);
+margin-left: 300px;
+margin-right: 300px;
+border-radius: 9px;
+}

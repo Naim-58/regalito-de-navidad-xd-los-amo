@@ -1,0 +1,35 @@
+html{
+    background-image: url(https://images2.alphacoders.com/140/1409643.png);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+    background-attachment: fixed; 
+    background-color: rgb(0, 11, 105);  
+
+}
+
+h1
+{
+    
+    border-radius: 8px;
+    margin-right: 100px;
+    margin-left: 100px;
+    text-align: center;
+    background-color: rgba(10, 3, 68, 0.822);
+color: rgb(251, 255, 0);
+}
+#Ayuda
+{
+    text-align: center;
+    color: rgb(208, 255, 0);
+ 
+margin-left: 300px;
+margin-right: 300px;
+    border-radius: 9px;
+}
+.buenas
+{
+border-radius: 6px;
+margin-left: 100px;
+margin-right: 100px;
+}

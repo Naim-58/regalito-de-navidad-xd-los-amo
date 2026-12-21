@@ -1,0 +1,151 @@
+html{
+    background-image: url(https://i.redd.it/aobk67tz93ae1.png);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+    background-attachment: fixed;    
+    background-color: rgba(219, 112, 112, 0.664);
+    }
+    .jp{
+    margin-left: 500px;
+    margin-right: 500px;
+    border-radius: 15px;
+    border: solid 5px; color: rgba(143, 0, 0, 0.596);
+    background-color: rgba(74, 148, 72, 0.651);
+    } 
+
+    h1{ 
+    border-radius: 50px;
+    margin-left: 500px;
+    margin-right: 500px;
+       background-color: rgba(0, 0, 0, 0.596);
+      text-align: center;
+      color: rgb(80, 255, 103);
+    }
+    .but1{
+    display: inline-block;
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    color: black;       
+    }
+    .but2{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+              
+    }
+    .but3{
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+          
+      }
+    .but4{
+    display: flex;
+    justify-content: center; 
+    align-items: center;           
+    }
+    .but5{
+  
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+              
+    }
+    .but6{
+  
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+           
+      }
+      .but8{
+     
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+             
+      }
+      .but9{
+    
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+         
+      }
+      .but10{
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+          
+      }
+      .but11{
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+      }
+      .but7{
+        display: flex;
+        justify-content: center; 
+        align-items: center;   
+      }
+    button{
+   border-radius: 50px;
+   border-color: deeppink;
+    background-color: rgb(0, 0, 0);
+    }
+
+    #XD1
+    {
+color: aqua;
+    }
+    #XD2
+    {
+color: chartreuse;
+    }
+    #XD3
+    {
+color: gold;
+     }
+
+    #XD4
+    {
+color: orangered;
+    }
+    #XD5
+    {
+color: red;
+    }
+
+    #XD6
+    {
+color: blueviolet;
+    }
+    #XD7
+    {
+      color: rgb(0, 153, 255);
+    }
+
+    #XD8
+    {
+color: azure;
+    }
+
+    #XD9
+    {
+color: palevioletred;
+    }
+
+    #XD10
+    {
+color: white;
+    }
+
+    #XD11
+    {
+color: greenyellow;
+    }
+    #azucar{
+        color: aqua;
+    }

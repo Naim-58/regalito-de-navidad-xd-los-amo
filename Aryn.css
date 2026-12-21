@@ -1,0 +1,26 @@
+html{
+    background-image: url(https://cloudfront-us-east-1.images.arcpublishing.com/artear/EPBJ3QX665CMDOUBQNZNFF2GL4.jpg);
+    background-size: cover;         
+    background-position: center;    
+    background-repeat: no-repeat;   
+ background-color: rgb(120, 226, 129);
+    background-attachment: fixed; 
+}
+h1{
+    border: 2px solid black;
+    background-color: rgba(84, 121, 29, 0.692);
+    color: rgb(0, 0, 0);
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+}
+#Ayuda
+{
+    border: 2px solid black;
+background-color: rgba(6, 100, 29, 0.651);
+color: rgb(0, 0, 0);
+text-align: center;
+margin-left: 300px;
+margin-right: 300px;
+border-radius: 9px;
+}
